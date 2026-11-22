@@ -23,6 +23,10 @@
         (lib.hiPrio nvim)
       ];
 
+      programs.nixvim.extraConfigLuaPre = ''
+        vim.opt.rtp:prepend("${neorex}/share/neorex/runtime")
+      '';
+
       xdg.configFile."rex/init.lua".text = ''
         pcall(dofile, os.getenv("HOME") .. "/.local/state/neorex/rex.lua")
       '';
