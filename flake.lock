@@ -279,6 +279,26 @@
         "url": "https://pkgs.superlogical.com/rex/nix/snapshot.tar.gz"
       }
     },
+    "rexia": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795081946,
+        "narHash": "sha256-VQmd0R4z4gFYBDHxH92P6IDqc1MRmlZ6942fHWSJuvQ=",
+        "owner": "hackrdotsh",
+        "repo": "rexia",
+        "rev": "81c32861c9a5aaa777e969bf574a5e11876e6d4a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hackrdotsh",
+        "repo": "rexia",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "disko": "disko",
@@ -293,6 +313,7 @@
         "nixvim": "nixvim",
         "nixvim-config": "nixvim-config",
         "rex": "rex",
+        "rexia": "rexia",
         "systems": "systems",
         "treefmt-nix": "treefmt-nix"
       }
