@@ -11,17 +11,22 @@
   };
 
   flake.modules.homeManager.base =
-    { lib, osConfig, ... }:
+    {
+      config,
+      lib,
+      pkgs,
+      ...
+    }:
     {
       imports = [ inputs.rex.homeManagerModules.default ];
 
       programs.rex.enable = true;
-      services.rex.enable = true;
+      services.rex.enable = pkgs.stdenv.hostPlatform.isLinux;
       programs.ssh.enable = true;
       programs.ssh.enableDefaultConfig = false;
 
       programs.zsh.initContent = ''
-        source <(${lib.getExe osConfig.services.rex.package} completion zsh)
+        source <(${lib.getExe config.programs.rex.package} completion zsh)
       '';
     };
 }
