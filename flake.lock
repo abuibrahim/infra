@@ -206,15 +206,15 @@
         "zig-overlay": "zig-overlay"
       },
       "locked": {
-        "lastModified": 1795815786,
-        "narHash": "sha256-HK6sVfScUboUgnPZYOEaeVe/hfZPg+Ntpt9jDBL/P8U=",
-        "owner": "abuibrahim",
+        "lastModified": 1796394932,
+        "narHash": "sha256-q2zDDEbRtcHzjcE381W0RhEmlo3QL6bN5SBzo5/MnXQ=",
+        "owner": "alexrlocke",
         "repo": "neorex",
-        "rev": "ab491165c2a0d522020ee58420d200be19033af5",
+        "rev": "d2fc39eb32fbd14bb386c8e6743c9ce22b912d21",
         "type": "github"
       },
       "original": {
-        "owner": "abuibrahim",
+        "owner": "alexrlocke",
         "repo": "neorex",
         "type": "github"
       }

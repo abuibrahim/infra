@@ -58,7 +58,7 @@
     };
 
     neorex = {
-      url = "github:abuibrahim/neorex";
+      url = "github:alexrlocke/neorex";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.zig-overlay.inputs.systems.follows = "systems";
       inputs.zig-overlay.inputs.flake-compat.follows = "git-hooks/flake-compat";
