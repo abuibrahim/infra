@@ -206,11 +206,11 @@
         "zig-overlay": "zig-overlay"
       },
       "locked": {
-        "lastModified": 1798487180,
-        "narHash": "sha256-MZQhz9ov8+pHHRazgfvMeVvkDPUeAgQGNz1H0DL3f+g=",
+        "lastModified": 1798505057,
+        "narHash": "sha256-tkM5OrJN+yzzA+JmwYhhyfzQqqvhRvFdHz/PVVR7zP0=",
         "owner": "alexrlocke",
         "repo": "neorex",
-        "rev": "bfb4535cab6bf1d353433d798f3bb1fb35db4391",
+        "rev": "101ce6072a4c47a703060b4fb31c18d5d5dd1910",
         "type": "github"
       },
       "original": {
@@ -344,11 +344,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797539944,
-        "narHash": "sha256-4a9C6IZfl7vKyJMr/bxLuajv4ZRbA29rkEzD5ltBTM0=",
+        "lastModified": 1798509426,
+        "narHash": "sha256-DA7TwIcoV7wn2PbV7c3kGTfBXn94BJsikFokftxsVUw=",
         "owner": "abuibrahim",
         "repo": "nixvim",
-        "rev": "9191fd246ee9c39eeb6f5e36328f3a056d8c0c70",
+        "rev": "ff746afec253cd263aa53a6e2a75f6e21cbd8d06",
         "type": "github"
       },
       "original": {
