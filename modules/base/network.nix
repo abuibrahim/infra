@@ -12,7 +12,7 @@
         };
       };
       environment.systemPackages = with pkgs; [
-        gpclient
+        # gpclient
         gpauth
         gp-saml-gui
         openconnect
