@@ -7,5 +7,7 @@
     };
 
     hardware.graphics.enable = true;
+
+    boot.blacklistedKernelModules = [ "nouveau" ];
   };
 }
