@@ -17,6 +17,8 @@
           _children = [
             { include._args = [ "${config.home.homeDirectory}/.config/mandara/generated/niri.kdl" ]; }
           ];
+          input.keyboard.xkb.layout = "us,us";
+          input.keyboard.xkb.variant = ",dvorak";
           layout.focus-ring.off = { };
           layout.gaps = 8;
 
@@ -76,6 +78,8 @@
             "Mod+Equal".set-column-width = [ "+10%" ];
             "Mod+Shift+Minus".set-window-height = [ "-10%" ];
             "Mod+Shift+Equal".set-window-height = [ "+10%" ];
+            "Mod+I".switch-layout = [ "next" ];
+            "Mod+G".switch-layout = [ "next" ];
           };
         };
       };
